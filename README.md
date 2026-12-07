@@ -156,7 +156,7 @@ Academic Category
  Islamic Studies
 
  General Education
-
+jammart ahle sunnat
 Jammat
 
 You could configure:
