@@ -228,7 +228,7 @@ Teacher Categories
  Hafiz
 
  Qari
-
+qarii  ff
  Urdu Teacher
 
  Arabic Teacher
