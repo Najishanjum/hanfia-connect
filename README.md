@@ -87,7 +87,7 @@ Example:
 🧑‍🎓 2. Student Management System
 
 This can be the core feature.
-
+hghgh
 Every student gets a unique:
 
 Student ID
